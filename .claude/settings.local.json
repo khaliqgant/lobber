@@ -7,7 +7,13 @@
       "mcp__mcp-agent-mail__register_agent",
       "mcp__mcp-agent-mail__fetch_inbox",
       "mcp__mcp-agent-mail__whois",
-      "mcp__mcp-agent-mail__send_message"
+      "mcp__mcp-agent-mail__send_message",
+      "mcp__mcp-agent-mail__health_check",
+      "Skill(superpowers:test-driven-development)",
+      "mcp__mcp-agent-mail__request_contact",
+      "mcp__mcp-agent-mail__list_contacts",
+      "Skill(prpm-json-best-practices-skill)",
+      "WebFetch(domain:expose.dev)"
     ],
     "deny": [],
     "ask": []
